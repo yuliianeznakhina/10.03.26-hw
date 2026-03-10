@@ -1,0 +1,13 @@
+.App
+{
+    display: flex;
+    
+}
+
+.check {
+    list-style-image: url('../public/Green-check-mark.png');
+}
+
+.cross {
+    list-style-image: url('../public/delete-symbol.png');
+}
